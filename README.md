@@ -11,10 +11,10 @@ Pengurus inti memeriksa hasilnya sebelum memasukkannya ke rekap kegiatan.
 
 Siapkan Python, Git, dan kunci Gemini API yang dapat mengakses model proyek.
 
-1. Salin repositori ke laptop. Ganti `URL_REPO` dengan tautan HTTPS repositori kelompok.
+1. Salin repositori kelompok ke laptop
 
    ```powershell
-   https://github.com/muhalmihdar07-ui/rekap-ukm-kelompok-4.git
+   git clone https://github.com/muhalmihdar07-ui/rekap-ukm-kelompok-4.git
    cd rekap-ukm-kelompok-4
    ```
 
